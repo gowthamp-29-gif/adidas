@@ -10,6 +10,7 @@ export default defineConfig(() => {
     plugins: [
       react(),
       tailwindcss(),
+
       // Copies src/assets into dist/ so root-relative URLs still resolve.
       {
         name: 'copy-unbundled-src-assets',
@@ -18,6 +19,7 @@ export default defineConfig(() => {
           if (error) {
             return;
           }
+
           const distDir = path.resolve(__dirname, 'dist');
           const srcAssets = path.resolve(__dirname, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
@@ -39,6 +41,8 @@ export default defineConfig(() => {
     },
 
     server: {
+      host: '0.0.0.0',
+      allowedHosts: ['adidas-9zx5.onrender.com'],
       open: 'msedge',
       hmr: process.env.DISABLE_HMR !== 'true',
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
