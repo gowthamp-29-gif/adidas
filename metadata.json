@@ -1,0 +1,6 @@
+{
+  "name": "STRIDE — 3D Monochrome Sneaker Store",
+  "description": "Luxury black-and-white interactive 3D sneaker e-commerce platform with 360-degree GLB inspection, GSAP scroll choreography, MongoDB catalog, and full checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
